@@ -5,17 +5,19 @@
 
 # DH-OmniFace: A Large-Scale and Multi-Attribute Dataset Suite for Controllable Face Video Generation
 
-<span style="font-size: 24px; font-weight: bold;">🏆 Arxiv 2025 🏆</span>
+<span style="font-size: 24px; font-weight: bold;">🎉 Accepted by IEEE Transactions on Multimedia (TMM), 2026 🎉</span>
 
-[![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=b31b1b)](#)
-[![Project Website](https://img.shields.io/badge/DH--FaceVid--1K-Website-4CAF50?logo=googlechrome&logoColor=white)](https://fenghe12.github.io/DH-OmniFace/)
-[![Dataset v1.1](https://img.shields.io/badge/Request_Access-v1.0-8A2BE2?style=flat&logo=apache-spark&logoColor=white)](https://docs.google.com/forms/d/e/1FAIpQLSeSMkATTXO22YvLFj-qC_hDM8LCd912Y45cdyINU91HbgP9KQ/viewform?usp=header)
+[![Paper](https://img.shields.io/badge/IEEE%20TMM-2026%20Accepted-28a745)](#)
+[![Project Website](https://img.shields.io/badge/DH--OmniFace-Website-4CAF50?logo=googlechrome&logoColor=white)](https://fenghe12.github.io/DH-OmniFace/)
+[![Dataset on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-DH--OmniFace-yellow?style=flat)](https://huggingface.co/datasets/jjuik2014/DH-OmniFace)
 
 </div>
 
-Official repository of **DH-OmniFace: A Large-Scale and Multi-Attribute Dataset Suite for Controllable Face Video Generation**.
+Official repository of **DH-OmniFace: A Large-Scale and Multi-Attribute Dataset Suite for Controllable Face Video Generation** (Accepted by **IEEE TMM 2026**).
 
 *[He Feng](https://github.com/fenghe12), [Donglin Di](https://scholar.google.com/citations?hl=zh-CN&user=L8tcNioAAAAJ), [Tonghua Su](https://scholar.google.hk/citations?hl=zh-CN&user=67fxVzoAAAAJ), [Xiu Su](#), [Zhongjie Wang](#), [Xiangqian Wu](#), and [Lei Fan](https://hellodfan.github.io/)*
+
+> 📢 **Release Notice:** The **DH-OmniFace** dataset suite will be publicly available soon on [Hugging Face](https://huggingface.co/datasets/jjuik2014/DH-OmniFace)—stay tuned! To access the dataset upon release, please submit an institutional access request on Hugging Face and agree to the `dh-facevid-1k` non-commercial research license.
 
 ---
 
@@ -35,23 +37,24 @@ i) fine-tuning generative backbones, ii) proposing the FACET benchmark, and iii)
 ![Application](static\images\application.png)
 **Scale:** 340k samples / 1.8k hrs duration / ~5 TB
 
-If you wish to download the DH-OmniFace dataset, please follow these steps:
+> **Status:** The **DH-OmniFace** dataset suite will be publicly available soon on [**Hugging Face**](https://huggingface.co/datasets/jjuik2014/DH-OmniFace)! Stay tuned!
 
-1.  **Fill out the request form**: To prevent misuse of the dataset, we require you to submit information for review and approval. Please carefully fill out [**this form**](https://docs.google.com/forms/d/e/1FAIpQLSeSMkATTXO22YvLFj-qC_hDM8LCd912Y45cdyINU91HbgP9KQ/viewform?usp=header). **You must use an official institutional email address and clearly state your research purpose.** Requests from personal email providers (e.g., Gmail, Outlook) will be rejected. When filling out the form, ensure your information is accurate, especially **your email address**, as this is where we will send the download instructions.
+To access the dataset upon release, please follow these steps:
 
-2.  **Await email delivery**: Once we receive and approve your submission, we will send you an email with download instructions, typically **within 2-3 working days**. Please keep an eye on your inbox, including the spam or junk mail folders, to avoid missing our message. We currently support the four download methods specified in the request form. For optimal performance, we recommend using either Aliyun Drive or Hugging Face.
+1. **Submit an institutional access request on Hugging Face**: Visit [**jjuik2014/DH-OmniFace**](https://huggingface.co/datasets/jjuik2014/DH-OmniFace), log in with your institutional Hugging Face account, state your research purpose clearly, and agree to the **`dh-facevid-1k` non-commercial research license**. Requests from personal email providers (e.g., Gmail, Outlook) will be rejected.
 
-3.  **Download the dataset**: After receiving the email, you can click the download link provided and follow the instructions on the page to complete the download process. If you encounter any issues or do not receive the email within a reasonable time, please contact us at **fenghe021209@gmail.com**.
+2. **Await approval & download**: All access requests are manually reviewed to prevent misuse. Once approved and published, files can be downloaded directly via Hugging Face (`huggingface-cli` / `hf` or web interface). If you encounter any issues, contact **fenghe021209@gmail.com**.
 
-**Note:** These video samples are sourced from crowd-sourcing platforms. To ensure the proper use of the data and prevent misuse, we manually review all download requests. By downloading and using this dataset, you are required to comply with [**the license agreement**](https://github.com/fenghe12/DH-OmniFace/blob/main/LICENSE). Thank you for your understanding and cooperation.
+**Note:** These video samples are sourced from crowd-sourcing platforms. By downloading and using this dataset, you are required to comply with [**the license agreement**](https://github.com/fenghe12/DH-OmniFace/blob/main/LICENSE). Thank you for your understanding and cooperation.
 
 ---
 
 ## 🚀 Open-source Plan
 
-Our open-source roadmap is as follows. We will update the status here as we make progress.
+Our open-source roadmap is ongoing. We will update the status here as we make progress.
 
-- 🔄 Phase 1: Open all dataset videos and annotations (On-going)
+- 🔄 **Phase 1 (Ongoing)**: Release the DH-OmniFace dataset suite on [Hugging Face](https://huggingface.co/datasets/jjuik2014/DH-OmniFace) (available upon institutional access request & non-commercial license approval).
+- 🧪 **Phase 2 (Planned)**: Release the FACET benchmark evaluation toolkit and attribute annotation protocols alongside the dataset.
 
 
 ---
@@ -230,21 +233,22 @@ generation using Qwen2.5-VL and Llama 3, followed by two-stage manual verificati
 
 ---
 
-## 🧠 Trained Models
+## 🧪 Evaluation Toolkit (FACET Benchmark)
 
-**[Coming Soon]**
+The FACET benchmark evaluation scripts and protocol documentation will be released alongside the dataset suite.
 
 ---
 
 ## ✒️ Citation
 
-**[Coming Soon]**
-<!-- If you find the DH-OmniFace dataset useful for your work, please consider citing our paper:
-```
-@inproceedings{di2025facevid,
-      title = {DH-FaceVid-1K: A Large-Scale High-Quality Dataset for Face Video Generation},
-      author = {Di, Donglin and Feng, He and Sun, Wenzhang and Ma, Yongjia and Li, Hao and Chen, Wei and Fan, Lei and Su, Tonghua and Yang, Xun},
-      booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-      year = {2025}
+If you find **DH-OmniFace** useful for your research, please consider citing our paper:
+
+```bibtex
+@article{feng2026dhomniface,
+  title     = {DH-OmniFace: A Large-Scale and Multi-Attribute Dataset Suite for Controllable Face Video Generation},
+  author    = {Feng, He and Di, Donglin and Su, Tonghua and Su, Xiu and Wang, Zhongjie and Wu, Xiangqian and Fan, Lei},
+  journal   = {IEEE Transactions on Multimedia},
+  year      = {2026},
+  note      = {Accepted}
 }
-``` -->
+```
